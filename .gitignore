@@ -19,3 +19,6 @@ Thumbs.db
 
 # Streamlit
 .streamlit/
+
+token.txt
+*.txt
