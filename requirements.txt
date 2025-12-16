@@ -1,0 +1,10 @@
+```txt
+numpy
+tqdm
+rich
+python-dotenv
+pydub
+soundfile
+webrtcvad
+faster-whisper
+pypandoc
